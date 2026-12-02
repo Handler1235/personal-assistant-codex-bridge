@@ -1,0 +1,36 @@
+{
+  "schema_version": 2,
+  "layout": "r131-shared-generation-v2",
+  "bridge_version": "0.12.50-r131-project-scope-registry.r1.2",
+  "fixed_install_root": "C:/BridgeExample/project/candidate",
+  "cli_pin": {
+    "path": "C:/Program Files/ExampleBridge Direct Codex/runtime/codex/bin/codex.exe",
+    "version": "0.171.0",
+    "sha256": "2b4599512048add5cbdbac0f3e17910c53bbe9417c3c629d042c525606513d68"
+  },
+  "legacy_control": "REJECT_NO_MIGRATION",
+  "generation_id": "g-<lowercase UUID>",
+  "state_layout": "state/<instance>/generations/<generation>/<backend|tui-request-hash>.<launch|claim|runtime>.json",
+  "initial_claim": "state/<instance>/shared-initial.claim.json",
+  "successor_claim": "state/<instance>/generations/<previous-generation>/successor.claim.json",
+  "helper_sha256": {
+    "Probe-Session.ps1": "1b3fb276dcea48035047c09c68b10cb3aef3e8194c858e0ade25e897ff347cf9",
+    "Start-NativeConsole.ps1": "8db5ab9636d34673cea5d713827a70ef07750efa9f14fecc8ae4c841a0424a6d",
+    "Inspect-NativeConsole.ps1": "99ffa86a8fd484cec7f2af520463e8559988e04e6f60b707ddb698340f4d9949",
+    "Inspect-WriteScope.ps1": "a14b09ee401787afd5acf84e06435a2231f9cb2df5b0188135542bd36f74f586",
+    "Inspect-ProjectPaths.ps1": "f94023c58edfb5aab781d0cc0bc2ae1cac92cfb7271258aa66526ba4583dc1b0"
+  },
+  "approval_artifact": false,
+  "release_installable": false,
+  "incomplete_reason": "Same-version independent acceptance and controlled adoption are tracked by adjacent receipts; no settings or live state are included in this isolated candidate.",
+  "hub_authorization_contract": "r131-general-occupancy-v1",
+  "window_settlement": "R14.1 CURRENT_OWNED_NEW_WINDOW; exact normal exit, terminal tasks, no unknown, explicit owner unsaved disposition; immutable history preserved",
+  "endpoint_layout": "ipc-r88/b-<base64url(first12bytes(SHA256(machine_id/instance_id)))>",
+  "endpoint_utf8_bytes_max": 107,
+  "endpoint_existing_policy": "REJECT_EXISTS_OR_UNKNOWN_NO_REPLAY",
+  "window_pause": "R14.5 fresh owned complete terminal-turn comparison; original coverage_gap preserved; old/unknown/other gaps reject",
+  "boot_ended_resource_contract": "r131-boot-ended-stdio-v1; prior local resources only, external effects and historical UNKNOWN unchanged",
+  "boot_resource_helper_sha256": "ff965a4c827a97ee475b2a0f093ace79f91619a8360d8ad1d2170a009351e135",
+  "concurrency_policy": "r131-native-session-single-writer-v1",
+  "project_registry_contract": "r131-project-write-registry-v1"
+}

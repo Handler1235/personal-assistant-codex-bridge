@@ -1,0 +1,6 @@
+{
+  "connector": "asdk_app_example_fixture",
+  "tunnel": "tunnel_example_fixture",
+  "endpoint": "https://example.invalid",
+  "notes": "Illustrative only. Each authorized deployment must provide its own bound configuration outside this archive."
+}

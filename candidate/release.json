@@ -1,0 +1,7 @@
+{
+  "protocol": 1,
+  "release_id": "personal-assistant-codex-bridge-archive-r1.2",
+  "version": "0.12.50-r131-project-scope-registry.r1.2",
+  "manifest_sha256": "bdaee6339ce68f87739b9327c7d2e05861d73d2b64d224c5bc1b290071acf32e",
+  "scoped_threads": true
+}
